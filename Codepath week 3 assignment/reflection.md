@@ -1,0 +1,2 @@
+#Reflection
+While working on this project, I ran into a few key bugs that helped me understand how my game logic was structured and where things were breaking down. One of the main issues was th game difficulty not actually changing, the restart button existing but not working and the difficulty options also not changing.  There was errors in the functions and the logic behind them wasn't sound. Also when the difficulty DID change the tries and the number range didn't change at all so that was another bug, that had to be checked for even after the bug was fixed.
